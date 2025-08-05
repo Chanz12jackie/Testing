@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/tesntng=1.0.dtd">
+<suite name="MasterSuite" parallel="false">
+
+	<suite-files>
+	<suite-file path="ignoreTestSwagLabs.xml"/>
+	
+	</suite-files>
+
+
+</suite>
